@@ -1,4 +1,4 @@
-﻿<p align="center">
+<p align="center">
   <img src="banner.svg" alt="Dilshodbek Davronov — Backend · DevOps · AI Engineer. Assalomu alaykum, I am Dilshodbek Davronov. Islam & IT — building useful software with intention." width="100%">
 </p>
 
@@ -11,13 +11,13 @@
 
 ## About
 
-**Assalomu alaykum!** I'm Dilshodbek — a developer from Tashkent, Uzbekistan, building across **backends**, **Linux infrastructure**, and **applied AI**. I like owning a problem from first sketch to a live server: designing the architecture, writing the code, deploying it, and keeping it running.
+**Assalomu alaykum!** I'm Dilshodbek — a software engineer building across **backends**, **Linux infrastructure**, and **applied AI**. I like owning a problem from first sketch to a live server: designing the architecture, writing the code, deploying it, and keeping it running.
 
 > **Islam & IT** — honest craft, clean architecture, and never stopping the learning.
 
-- **Currently** — building **All Language speech AI**: STT & TTS pipelines, models and datasets.
-- **Exploring** — Rust, systems design and training my own models.
-- **Open to** — remote roles and collaborations in Backend · DevOps · AI.
+- **Currently** — building **multilingual speech AI**: STT & TTS pipelines, models, and datasets.
+- **Exploring** — Rust, systems design, and training my own models.
+- **Open to** — global remote roles and collaborations in Backend · DevOps · AI.
 
 <p align="center">
   <img src="terminal.svg" alt="Animated terminal: whoami, focus.txt and status — Dilshodbek, backend · devops · ai engineer, open to remote roles" width="100%">
@@ -87,7 +87,7 @@ Four projects, each taken from first sketch to something real.
 </p>
 
 <p align="center">
-  <a href="https://panel-typp.onrender.com/"><img src="work-gektor.jpg" alt="Gektor — B2B Buyer Cabinet: buyer portal with sourcing, live request tracking and print-ready A4 PDF invoices in RU, UZ and EN. React 19, TypeScript, Vite 8, Tailwind v4, jsPDF." width="100%"></a>
+  <a href="https://panel-typp.onrender.com/"><img src="work-gektor.jpg" alt="Gektor — B2B Buyer Cabinet: buyer portal with sourcing, live request tracking and print-ready A4 PDF invoices in multiple languages. React 19, TypeScript, Vite 8, Tailwind v4, jsPDF." width="100%"></a>
   <br>
   <sub><b>Gektor — B2B Buyer Cabinet</b> &nbsp;·&nbsp; React 19 &nbsp;·&nbsp; TypeScript &nbsp;·&nbsp; Vite 8 &nbsp;·&nbsp; Tailwind v4 &nbsp;·&nbsp; jsPDF &nbsp;·&nbsp; <a href="https://panel-typp.onrender.com/">Live demo ↗</a> &nbsp;·&nbsp; <a href="https://github.com/DavronovDilshodbek/panel">Source ↗</a></sub>
 </p>
@@ -99,9 +99,9 @@ Four projects, each taken from first sketch to something real.
 </p>
 
 <p align="center">
-  <a href="https://github.com/DavronovDilshodbek/resume"><img src="work-resume.jpg" alt="Resume — Trilingual PDF: print-ready résumé in English, Russian and Uzbek, six typeset pages with editorial layout." width="100%"></a>
+  <a href="https://github.com/DavronovDilshodbek/resume"><img src="work-resume.jpg" alt="Resume — Multilingual PDF: print-ready résumé in three languages, six typeset pages with editorial layout." width="100%"></a>
   <br>
-  <sub><b>Resume — Trilingual PDF</b> &nbsp;·&nbsp; EN &nbsp;·&nbsp; RU &nbsp;·&nbsp; UZ &nbsp;·&nbsp; Print-ready &nbsp;·&nbsp; <a href="https://github.com/DavronovDilshodbek/resume">Source ↗</a></sub>
+  <sub><b>Resume — Multilingual PDF</b> &nbsp;·&nbsp; Print-ready &nbsp;·&nbsp; 6 Pages &nbsp;·&nbsp; <a href="https://github.com/DavronovDilshodbek/resume">Source ↗</a></sub>
 </p>
 
 <p align="center">
