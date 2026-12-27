@@ -1,195 +1,131 @@
-&#x20;\<p align="center">   \<img src="banner.svg" alt="Dilshodbek Davronov — Backend, Systems, DevOps and AI Engineering" width="100%"> \</p>
+﻿<p align="center">
+  <img src="banner.svg" alt="Dilshodbek Davronov — Backend · DevOps · AI Engineer. Assalomu alaykum, I am Dilshodbek Davronov. Islam & IT — building useful software with intention." width="100%">
+</p>
 
-\<h1 align="center">DILSHODBEK DAVRONOV\</h1>
+<p align="center">
+  <a href="https://t.me/DavronovOrg"><img src="https://img.shields.io/badge/Telegram-DavronovOrg-17171A?style=flat-square&logo=telegram&logoColor=26A5E4" alt="Telegram"></a>&nbsp;
+  <a href="mailto:shohruhakang89@gmail.com"><img src="https://img.shields.io/badge/Email-shohruhakang89@gmail.com-17171A?style=flat-square&logo=gmail&logoColor=EA4335" alt="Email"></a>&nbsp;
+  <a href="https://huggingface.co/shohruhakang89"><img src="https://img.shields.io/badge/Hugging%20Face-shohruhakang89-17171A?style=flat-square&logo=huggingface&logoColor=FFD21E" alt="Hugging Face"></a>&nbsp;
+  <a href="https://github.com/DavronovDilshodbek"><img src="https://img.shields.io/badge/GitHub-DavronovDilshodbek-17171A?style=flat-square&logo=github&logoColor=FFFFFF" alt="GitHub"></a>
+</p>
 
-\<p align="center">   \<samp>BACKEND ENGINEERING\&nbsp; / \&nbsp;SYSTEMS\&nbsp; / \&nbsp;DEVOPS\&nbsp; / \&nbsp;APPLIED AI\</samp> \</p>
+## About
 
-\<p align="center">   \<a href="[https://t.me/DavronovOrg](https://t.me/DavronovOrg)">\<img src="[https://img.shields.io/badge/TELEGRAM-17171A?style=for-the-badge&logo=telegram&logoColor=26A5E4](https://img.shields.io/badge/TELEGRAM-17171A?style=for-the-badge\&logo=telegram\&logoColor=26A5E4)" alt="Telegram">\</a>   \<a href="mailto\:shohruhakang89\@gmail.com">\<img src="[https://img.shields.io/badge/EMAIL-17171A?style=for-the-badge&logo=gmail&logoColor=EA4335](https://img.shields.io/badge/EMAIL-17171A?style=for-the-badge\&logo=gmail\&logoColor=EA4335)" alt="Email">\</a>   \<a href="[https://github.com/DavronovDilshodbek](https://github.com/DavronovDilshodbek)">\<img src="[https://img.shields.io/badge/GITHUB-17171A?style=for-the-badge&logo=github&logoColor=FFFFFF](https://img.shields.io/badge/GITHUB-17171A?style=for-the-badge\&logo=github\&logoColor=FFFFFF)" alt="GitHub">\</a>   \<a href="[https://huggingface.co/shohruhakang89](https://huggingface.co/shohruhakang89)">\<img src="[https://img.shields.io/badge/HUGGING%20FACE-17171A?style=for-the-badge&logo=huggingface&logoColor=FFD21E](https://img.shields.io/badge/HUGGING%20FACE-17171A?style=for-the-badge\&logo=huggingface\&logoColor=FFD21E)" alt="Hugging Face">\</a> \</p>
+**Assalomu alaykum!** I'm Dilshodbek — a developer from Tashkent, Uzbekistan, building across **backends**, **Linux infrastructure**, and **applied AI**. I like owning a problem from first sketch to a live server: designing the architecture, writing the code, deploying it, and keeping it running.
 
-\<p align="center">   \<img src="[https://img.shields.io/badge/LOCATION-TASHKENT%2C%20UZBEKISTAN-17171A?style=flat-square](https://img.shields.io/badge/LOCATION-TASHKENT%2C%20UZBEKISTAN-17171A?style=flat-square)" alt="Location">   \<img src="[https://img.shields.io/badge/WORK-REMOTE%20%2F%20GLOBAL-17171A?style=flat-square](https://img.shields.io/badge/WORK-REMOTE%20%2F%20GLOBAL-17171A?style=flat-square)" alt="Remote">   \<img src="[https://img.shields.io/badge/STATUS-OPEN%20TO%20COLLABORATION-17171A?style=flat-square](https://img.shields.io/badge/STATUS-OPEN%20TO%20COLLABORATION-17171A?style=flat-square)" alt="Open to collaboration"> \</p>
+> **Islam & IT** — honest craft, clean architecture, and never stopping the learning.
 
----
+- **Currently** — building **Uzbek speech AI**: STT & TTS pipelines, models and datasets.
+- **Exploring** — Rust, systems design and training my own models.
+- **Open to** — remote roles and collaborations in Backend · DevOps · AI.
 
-### `01 / PROFILE`
+<p align="center">
+  <img src="terminal.svg" alt="Animated terminal: whoami, focus.txt and status — Dilshodbek, backend · devops · ai engineer, open to remote roles" width="100%">
+</p>
 
-I am a developer from **Tashkent, Uzbekistan**, working across backend systems, Linux infrastructure, and applied artificial intelligence.
+## Stack
 
-My approach goes beyond writing code. I enjoy understanding the entire engineering lifecycle — from system architecture and implementation to deployment, infrastructure, optimization, and maintenance.
+<p align="center">
+  <sub><b>LANGUAGES</b></sub><br>
+  <img src="https://img.shields.io/badge/Python-17171A?style=flat-square&logo=python&logoColor=FFD43B" alt="Python">
+  <img src="https://img.shields.io/badge/C%2B%2B-17171A?style=flat-square&logo=cplusplus&logoColor=659AD2" alt="C++">
+  <img src="https://img.shields.io/badge/Rust-17171A?style=flat-square&logo=rust&logoColor=F74C00" alt="Rust">
+  <img src="https://img.shields.io/badge/PHP-17171A?style=flat-square&logo=php&logoColor=777BB4" alt="PHP">
+  <img src="https://img.shields.io/badge/Kotlin-17171A?style=flat-square&logo=kotlin&logoColor=A97BFF" alt="Kotlin">
+  <img src="https://img.shields.io/badge/TypeScript-17171A?style=flat-square&logo=typescript&logoColor=3178C6" alt="TypeScript">
+  <img src="https://img.shields.io/badge/JavaScript-17171A?style=flat-square&logo=javascript&logoColor=F7DF1E" alt="JavaScript">
+</p>
 
-I focus on building practical technology, solving technical problems, and turning ideas into working systems.
+<p align="center">
+  <sub><b>BACKEND &amp; DATA</b></sub><br>
+  <img src="https://img.shields.io/badge/FastAPI-17171A?style=flat-square&logo=fastapi&logoColor=009688" alt="FastAPI">
+  <img src="https://img.shields.io/badge/Flask-17171A?style=flat-square&logo=flask&logoColor=FFFFFF" alt="Flask">
+  <img src="https://img.shields.io/badge/Node.js-17171A?style=flat-square&logo=nodedotjs&logoColor=5FA04E" alt="Node.js">
+  <img src="https://img.shields.io/badge/REST%20API-17171A?style=flat-square" alt="REST API">
+  <img src="https://img.shields.io/badge/PostgreSQL-17171A?style=flat-square&logo=postgresql&logoColor=4169E1" alt="PostgreSQL">
+  <img src="https://img.shields.io/badge/SQLite-17171A?style=flat-square&logo=sqlite&logoColor=0F80CC" alt="SQLite">
+</p>
 
-```text
-┌─────────────────────────────────────────────────────────┐
-│  IDENTITY    Dilshodbek Davronov                         │
-│  DOMAIN      Backend / Systems / DevOps / Applied AI    │
-│  BASE        Tashkent, Uzbekistan                        │
-│  APPROACH    Architecture → Engineering → Deployment    │
-│  INTERESTS   Open Source · AI · Infrastructure · Rust   │
-└─────────────────────────────────────────────────────────┘
-```
+<p align="center">
+  <sub><b>FRONTEND</b></sub><br>
+  <img src="https://img.shields.io/badge/React-17171A?style=flat-square&logo=react&logoColor=61DAFB" alt="React">
+  <img src="https://img.shields.io/badge/Vite-17171A?style=flat-square&logo=vite&logoColor=646CFF" alt="Vite">
+  <img src="https://img.shields.io/badge/Tailwind%20CSS-17171A?style=flat-square&logo=tailwindcss&logoColor=38BDF8" alt="Tailwind CSS">
+  <img src="https://img.shields.io/badge/HTML5-17171A?style=flat-square&logo=html5&logoColor=E34F26" alt="HTML5">
+</p>
 
-> Engineering with integrity. Building with purpose. Learning without limits.
+<p align="center">
+  <sub><b>DEVOPS &amp; INFRASTRUCTURE</b></sub><br>
+  <img src="https://img.shields.io/badge/Linux-17171A?style=flat-square&logo=linux&logoColor=FCC624" alt="Linux">
+  <img src="https://img.shields.io/badge/Docker-17171A?style=flat-square&logo=docker&logoColor=2496ED" alt="Docker">
+  <img src="https://img.shields.io/badge/Git-17171A?style=flat-square&logo=git&logoColor=F05032" alt="Git">
+  <img src="https://img.shields.io/badge/VPS-17171A?style=flat-square" alt="VPS">
+  <img src="https://img.shields.io/badge/Cloudflare%20Tunnel-17171A?style=flat-square&logo=cloudflare&logoColor=F38020" alt="Cloudflare Tunnel">
+</p>
 
-### `02 / CURRENT OPERATIONS`
+<p align="center">
+  <sub><b>AI &amp; SPEECH</b></sub><br>
+  <img src="https://img.shields.io/badge/Hugging%20Face-17171A?style=flat-square&logo=huggingface&logoColor=FFD21E" alt="Hugging Face">
+  <img src="https://img.shields.io/badge/LLM-17171A?style=flat-square" alt="LLM">
+  <img src="https://img.shields.io/badge/STT-17171A?style=flat-square" alt="STT">
+  <img src="https://img.shields.io/badge/TTS-17171A?style=flat-square" alt="TTS">
+  <img src="https://img.shields.io/badge/AI%20Pipelines-17171A?style=flat-square" alt="AI Pipelines">
+</p>
 
-**01 — Uzbek Speech AI**
+<p align="center">
+  <img src="divider.svg" alt="" width="100%">
+</p>
 
-Developing and experimenting with Uzbek speech technologies:
+## Selected work
 
-- Speech-to-Text (STT) and Automatic Speech Recognition.
-- Text-to-Speech (TTS) and voice synthesis.
-- Dataset preparation, processing, and evaluation.
-- Model experimentation, fine-tuning, and inference pipelines.
-- Natural, high-quality speech generation for the Uzbek language.
+Four projects, each taken from first sketch to something real.
 
-**02 — Backend & Systems Engineering**
+<p align="center">
+  <a href="https://github.com/DavronovDilshodbek/Chat-Design-Glas"><img src="work-vesper.jpg" alt="Vesper — Liquid Glass Messenger: a fully interactive glassmorphism chat with direct chats, groups, channels, polls and voice notes. React 19, TypeScript 7, Tailwind v4, Motion 12." width="100%"></a>
+  <br>
+  <sub><b>Vesper — Liquid Glass Messenger</b> &nbsp;·&nbsp; React 19 &nbsp;·&nbsp; TypeScript 7 &nbsp;·&nbsp; Tailwind v4 &nbsp;·&nbsp; Motion 12 &nbsp;·&nbsp; <a href="https://github.com/DavronovDilshodbek/Chat-Design-Glas">Source ↗</a></sub>
+</p>
 
-Building server-side applications, APIs, data-driven systems, and technical infrastructure with an emphasis on maintainability, performance, and reliability.
+<p align="center">
+  <a href="https://panel-typp.onrender.com/"><img src="work-gektor.jpg" alt="Gektor — B2B Buyer Cabinet: buyer portal with sourcing, live request tracking and print-ready A4 PDF invoices in RU, UZ and EN. React 19, TypeScript, Vite 8, Tailwind v4, jsPDF." width="100%"></a>
+  <br>
+  <sub><b>Gektor — B2B Buyer Cabinet</b> &nbsp;·&nbsp; React 19 &nbsp;·&nbsp; TypeScript &nbsp;·&nbsp; Vite 8 &nbsp;·&nbsp; Tailwind v4 &nbsp;·&nbsp; jsPDF &nbsp;·&nbsp; <a href="https://panel-typp.onrender.com/">Live demo ↗</a> &nbsp;·&nbsp; <a href="https://github.com/DavronovDilshodbek/panel">Source ↗</a></sub>
+</p>
 
-**03 — Infrastructure & DevOps**
+<p align="center">
+  <a href="https://github.com/DavronovDilshodbek/Premium-Black-Landing-Page"><img src="work-premium.jpg" alt="Premium Black — Cinematic Landing: obsidian-black landing page with violet light, oversized typography, scroll reveals, parallax and 3D device mockups. HTML, CSS, JavaScript, zero dependencies." width="100%"></a>
+  <br>
+  <sub><b>Premium Black — Cinematic Landing</b> &nbsp;·&nbsp; HTML &nbsp;·&nbsp; CSS &nbsp;·&nbsp; JavaScript &nbsp;·&nbsp; <a href="https://github.com/DavronovDilshodbek/Premium-Black-Landing-Page">Source ↗</a></sub>
+</p>
 
-Working with Linux environments, Docker, VPS deployments, networking, Cloudflare Tunnel, and self-hosted services.
+<p align="center">
+  <a href="https://github.com/DavronovDilshodbek/resume"><img src="work-resume.jpg" alt="Resume — Trilingual PDF: print-ready résumé in English, Russian and Uzbek, six typeset pages with editorial layout." width="100%"></a>
+  <br>
+  <sub><b>Resume — Trilingual PDF</b> &nbsp;·&nbsp; EN &nbsp;·&nbsp; RU &nbsp;·&nbsp; UZ &nbsp;·&nbsp; Print-ready &nbsp;·&nbsp; <a href="https://github.com/DavronovDilshodbek/resume">Source ↗</a></sub>
+</p>
 
-**04 — Research & Exploration**
+<p align="center">
+  <img src="divider.svg" alt="" width="100%">
+</p>
 
-Exploring Rust, systems design, language model training, AI-assisted engineering, and ways to make computationally demanding technologies more accessible.
+## GitHub, by the numbers
 
-### `03 / TECHNOLOGY MATRIX`
+<p align="center">
+  <img src="stats.svg" alt="GitHub by the numbers: 144 contributions in the last 12 months, 34 repositories, 5 public projects, 27 active days, 6-day longest streak, and a contribution heatmap." width="100%">
+</p>
 
-\<p align="center">
-&#x20; \<sub>\<b>PROGRAMMING LANGUAGES\</b>\</sub>\<br>\<br>
-&#x20; \<img src="[https://img.shields.io/badge/Python-17171A?style=for-the-badge&logo=python&logoColor=FFD43B](https://img.shields.io/badge/Python-17171A?style=for-the-badge\&logo=python\&logoColor=FFD43B)" alt="Python">
-&#x20; \<img src="[https://img.shields.io/badge/C%2B%2B-17171A?style=for-the-badge&logo=cplusplus&logoColor=659AD2](https://img.shields.io/badge/C%2B%2B-17171A?style=for-the-badge\&logo=cplusplus\&logoColor=659AD2)" alt="C++">
-&#x20; \<img src="[https://img.shields.io/badge/Rust-17171A?style=for-the-badge&logo=rust&logoColor=F74C00](https://img.shields.io/badge/Rust-17171A?style=for-the-badge\&logo=rust\&logoColor=F74C00)" alt="Rust">
-&#x20; \<img src="[https://img.shields.io/badge/PHP-17171A?style=for-the-badge&logo=php&logoColor=777BB4](https://img.shields.io/badge/PHP-17171A?style=for-the-badge\&logo=php\&logoColor=777BB4)" alt="PHP">
-&#x20; \<img src="[https://img.shields.io/badge/Kotlin-17171A?style=for-the-badge&logo=kotlin&logoColor=A97BFF](https://img.shields.io/badge/Kotlin-17171A?style=for-the-badge\&logo=kotlin\&logoColor=A97BFF)" alt="Kotlin">
-&#x20; \<img src="[https://img.shields.io/badge/TypeScript-17171A?style=for-the-badge&logo=typescript&logoColor=3178C6](https://img.shields.io/badge/TypeScript-17171A?style=for-the-badge\&logo=typescript\&logoColor=3178C6)" alt="TypeScript">
-&#x20; \<img src="[https://img.shields.io/badge/JavaScript-17171A?style=for-the-badge&logo=javascript&logoColor=F7DF1E](https://img.shields.io/badge/JavaScript-17171A?style=for-the-badge\&logo=javascript\&logoColor=F7DF1E)" alt="JavaScript">
-\</p>
+## Contributions
 
-\<p align="center">
-&#x20; \<sub>\<b>BACKEND & DATA ENGINEERING\</b>\</sub>\<br>\<br>
-&#x20; \<img src="[https://img.shields.io/badge/FastAPI-17171A?style=for-the-badge&logo=fastapi&logoColor=009688](https://img.shields.io/badge/FastAPI-17171A?style=for-the-badge\&logo=fastapi\&logoColor=009688)" alt="FastAPI">
-&#x20; \<img src="[https://img.shields.io/badge/Flask-17171A?style=for-the-badge&logo=flask&logoColor=FFFFFF](https://img.shields.io/badge/Flask-17171A?style=for-the-badge\&logo=flask\&logoColor=FFFFFF)" alt="Flask">
-&#x20; \<img src="[https://img.shields.io/badge/Node.js-17171A?style=for-the-badge&logo=nodedotjs&logoColor=5FA04E](https://img.shields.io/badge/Node.js-17171A?style=for-the-badge\&logo=nodedotjs\&logoColor=5FA04E)" alt="Node.js">
-&#x20; \<img src="[https://img.shields.io/badge/PostgreSQL-17171A?style=for-the-badge&logo=postgresql&logoColor=4169E1](https://img.shields.io/badge/PostgreSQL-17171A?style=for-the-badge\&logo=postgresql\&logoColor=4169E1)" alt="PostgreSQL">
-&#x20; \<img src="[https://img.shields.io/badge/SQLite-17171A?style=for-the-badge&logo=sqlite&logoColor=0F80CC](https://img.shields.io/badge/SQLite-17171A?style=for-the-badge\&logo=sqlite\&logoColor=0F80CC)" alt="SQLite">
-&#x20; \<img src="[https://img.shields.io/badge/REST%20API-17171A?style=for-the-badge](https://img.shields.io/badge/REST%20API-17171A?style=for-the-badge)" alt="REST API">
-\</p>
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/DavronovDilshodbek/DavronovDilshodbek/output/snake-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/DavronovDilshodbek/DavronovDilshodbek/output/snake.svg">
+    <img src="https://raw.githubusercontent.com/DavronovDilshodbek/DavronovDilshodbek/output/snake-dark.svg" alt="An animated snake eating my contribution graph" width="100%">
+  </picture>
+  <br>
+  <sub>Self-updating — the snake wakes up every 12 hours and clears the board.</sub>
+</p>
 
-\<p align="center">
-&#x20; \<sub>\<b>FRONTEND & INTERFACE ENGINEERING\</b>\</sub>\<br>\<br>
-&#x20; \<img src="[https://img.shields.io/badge/React-17171A?style=for-the-badge&logo=react&logoColor=61DAFB](https://img.shields.io/badge/React-17171A?style=for-the-badge\&logo=react\&logoColor=61DAFB)" alt="React">
-&#x20; \<img src="[https://img.shields.io/badge/Vite-17171A?style=for-the-badge&logo=vite&logoColor=646CFF](https://img.shields.io/badge/Vite-17171A?style=for-the-badge\&logo=vite\&logoColor=646CFF)" alt="Vite">
-&#x20; \<img src="[https://img.shields.io/badge/Tailwind%20CSS-17171A?style=for-the-badge&logo=tailwindcss&logoColor=38BDF8](https://img.shields.io/badge/Tailwind%20CSS-17171A?style=for-the-badge\&logo=tailwindcss\&logoColor=38BDF8)" alt="Tailwind CSS">
-&#x20; \<img src="[https://img.shields.io/badge/HTML5-17171A?style=for-the-badge&logo=html5&logoColor=E34F26](https://img.shields.io/badge/HTML5-17171A?style=for-the-badge\&logo=html5\&logoColor=E34F26)" alt="HTML5">
-&#x20; \<img src="[https://img.shields.io/badge/CSS3-17171A?style=for-the-badge&logo=css3&logoColor=1572B6](https://img.shields.io/badge/CSS3-17171A?style=for-the-badge\&logo=css3\&logoColor=1572B6)" alt="CSS3">
-\</p>
-
-\<p align="center">
-&#x20; \<sub>\<b>DEVOPS & INFRASTRUCTURE\</b>\</sub>\<br>\<br>
-&#x20; \<img src="[https://img.shields.io/badge/Linux-17171A?style=for-the-badge&logo=linux&logoColor=FCC624](https://img.shields.io/badge/Linux-17171A?style=for-the-badge\&logo=linux\&logoColor=FCC624)" alt="Linux">
-&#x20; \<img src="[https://img.shields.io/badge/Docker-17171A?style=for-the-badge&logo=docker&logoColor=2496ED](https://img.shields.io/badge/Docker-17171A?style=for-the-badge\&logo=docker\&logoColor=2496ED)" alt="Docker">
-&#x20; \<img src="[https://img.shields.io/badge/Git-17171A?style=for-the-badge&logo=git&logoColor=F05032](https://img.shields.io/badge/Git-17171A?style=for-the-badge\&logo=git\&logoColor=F05032)" alt="Git">
-&#x20; \<img src="[https://img.shields.io/badge/Cloudflare-17171A?style=for-the-badge&logo=cloudflare&logoColor=F38020](https://img.shields.io/badge/Cloudflare-17171A?style=for-the-badge\&logo=cloudflare\&logoColor=F38020)" alt="Cloudflare">
-&#x20; \<img src="[https://img.shields.io/badge/VPS-17171A?style=for-the-badge](https://img.shields.io/badge/VPS-17171A?style=for-the-badge)" alt="VPS">
-\</p>
-
-\<p align="center">
-&#x20; \<sub>\<b>ARTIFICIAL INTELLIGENCE & SPEECH TECHNOLOGY\</b>\</sub>\<br>\<br>
-&#x20; \<img src="[https://img.shields.io/badge/PyTorch-17171A?style=for-the-badge&logo=pytorch&logoColor=EE4C2C](https://img.shields.io/badge/PyTorch-17171A?style=for-the-badge\&logo=pytorch\&logoColor=EE4C2C)" alt="PyTorch">
-&#x20; \<img src="[https://img.shields.io/badge/Hugging%20Face-17171A?style=for-the-badge&logo=huggingface&logoColor=FFD21E](https://img.shields.io/badge/Hugging%20Face-17171A?style=for-the-badge\&logo=huggingface\&logoColor=FFD21E)" alt="Hugging Face">
-&#x20; \<img src="[https://img.shields.io/badge/LLM-17171A?style=for-the-badge](https://img.shields.io/badge/LLM-17171A?style=for-the-badge)" alt="LLM">
-&#x20; \<img src="[https://img.shields.io/badge/STT-17171A?style=for-the-badge](https://img.shields.io/badge/STT-17171A?style=for-the-badge)" alt="STT">
-&#x20; \<img src="[https://img.shields.io/badge/TTS-17171A?style=for-the-badge](https://img.shields.io/badge/TTS-17171A?style=for-the-badge)" alt="TTS">
-&#x20; \<img src="[https://img.shields.io/badge/AI%20PIPELINES-17171A?style=for-the-badge](https://img.shields.io/badge/AI%20PIPELINES-17171A?style=for-the-badge)" alt="AI Pipelines">
-\</p>
-
-### `04 / SELECTED PROJECTS`
-
-A selection of engineering, product, and interface work.
-
-\<table>
-&#x20; \<tr>
-&#x20;   \<td width="50%" valign="top">
-&#x20;     \<a href="[https://github.com/DavronovDilshodbek/Chat-Design-Glas](https://github.com/DavronovDilshodbek/Chat-Design-Glas)">
-&#x20;       \<img src="preview-vesper.jpg" alt="Vesper — Liquid Glass Messenger" width="100%">
-&#x20;     \</a>
-&#x20;     \<h3>01. VESPER / LIQUID GLASS\</h3>
-&#x20;     \<p>A premium messenger interface inspired by modern glass design. Frosted surfaces, fluid interactions, an alpine night aesthetic, and a floating message composer.\</p>
-&#x20;     \<p>\<sub>REACT 19 · TYPESCRIPT · TAILWIND CSS 4 · MOTION\</sub>\</p>
-&#x20;     \<a href="[https://github.com/DavronovDilshodbek/Chat-Design-Glas](https://github.com/DavronovDilshodbek/Chat-Design-Glas)">EXPLORE REPOSITORY ↗\</a>
-&#x20;   \</td>
-&#x20;   \<td width="50%" valign="top">
-&#x20;     \<a href="[https://github.com/DavronovDilshodbek/panel](https://github.com/DavronovDilshodbek/panel)">
-&#x20;       \<img src="preview-gektor.jpg" alt="Gektor — B2B Buyer Cabinet" width="100%">
-&#x20;     \</a>
-&#x20;     \<h3>02. GEKTOR / B2B PORTAL\</h3>
-&#x20;     \<p>A digital buyer cabinet for a trading company, featuring product sourcing, request tracking, PDF invoice generation, and multilingual interfaces with light and dark themes.\</p>
-&#x20;     \<p>\<sub>REACT 19 · TYPESCRIPT · VITE 8 · JSPDF\</sub>\</p>
-&#x20;     \<a href="[https://github.com/DavronovDilshodbek/panel](https://github.com/DavronovDilshodbek/panel)">SOURCE CODE ↗\</a>
-&#x20;     \&nbsp;·\&nbsp;
-&#x20;     \<a href="[https://panel-typp.onrender.com/](https://panel-typp.onrender.com/)">LIVE DEMO ↗\</a>
-&#x20;   \</td>
-&#x20; \</tr>
-&#x20; \<tr>
-&#x20;   \<td width="50%" valign="top">
-&#x20;     \<a href="[https://github.com/DavronovDilshodbek/Premium-Black-Landing-Page](https://github.com/DavronovDilshodbek/Premium-Black-Landing-Page)">
-&#x20;       \<img src="preview-premium.jpg" alt="Premium Black — Cinematic Landing Page" width="100%">
-&#x20;     \</a>
-&#x20;     \<h3>03. PREMIUM BLACK / WEB DESIGN\</h3>
-&#x20;     \<p>A cinematic, dark landing page featuring oversized typography, violet lighting, 3D device mockups, and parallax motion — built without external dependencies.\</p>
-&#x20;     \<p>\<sub>HTML · CSS · JAVASCRIPT\</sub>\</p>
-&#x20;     \<a href="[https://github.com/DavronovDilshodbek/Premium-Black-Landing-Page](https://github.com/DavronovDilshodbek/Premium-Black-Landing-Page)">EXPLORE REPOSITORY ↗\</a>
-&#x20;   \</td>
-&#x20;   \<td width="50%" valign="top">
-&#x20;     \<a href="[https://github.com/DavronovDilshodbek/resume](https://github.com/DavronovDilshodbek/resume)">
-&#x20;       \<img src="preview-resume.png" alt="Trilingual résumé" width="100%">
-&#x20;     \</a>
-&#x20;     \<h3>04. RESUME / DOCUMENT DESIGN\</h3>
-&#x20;     \<p>A carefully designed, print-ready résumé with three language editions — English, Russian, and Uzbek — optimized for both digital viewing and print.\</p>
-&#x20;     \<p>\<sub>PDF · ENGLISH · RUSSIAN · UZBEK\</sub>\</p>
-&#x20;     \<a href="[https://github.com/DavronovDilshodbek/resume](https://github.com/DavronovDilshodbek/resume)">EXPLORE REPOSITORY ↗\</a>
-&#x20;   \</td>
-&#x20; \</tr>
-\</table>
-
-### `05 / ENGINEERING PHILOSOPHY`
-
-```yaml
-engineering:
-  understand_the_problem: true
-  design_before_complexity: true
-  build_for_maintainability: true
-  automate_repetitive_work: true
-  test_and_optimize: true
-  learn_continuously: true
-
-interests:
-  - open_source
-  - backend_architecture
-  - linux_and_systems
-  - artificial_intelligence
-  - speech_technology
-  - programming_languages
-```
-
-I value clean architecture, practical problem-solving, technical independence, and software that remains useful beyond its initial release.
-
-I am particularly interested in projects where backend engineering, infrastructure, and AI intersect.
-
-### `06 / LET'S BUILD SOMETHING`
-
-Open to **remote opportunities, international collaborations, and meaningful engineering projects** across:
-
-- Backend & Software Engineering
-- Linux, DevOps & Infrastructure
-- AI, LLM & Speech Technology
-
-Whether it is building a new system, improving existing infrastructure, or experimenting with emerging technologies, I am interested in solving real problems and creating useful things.
-
-\<p align="center">   \<a href="mailto\:shohruhakang89\@gmail.com">     \<img src="[https://img.shields.io/badge/CONTACT%20ME-17171A?style=for-the-badge&logo=gmail&logoColor=EA4335](https://img.shields.io/badge/CONTACT%20ME-17171A?style=for-the-badge\&logo=gmail\&logoColor=EA4335)" alt="Contact me">   \</a>   \<a href="[https://t.me/DavronovOrg](https://t.me/DavronovOrg)">     \<img src="[https://img.shields.io/badge/CONNECT%20ON%20TELEGRAM-17171A?style=for-the-badge&logo=telegram&logoColor=26A5E4](https://img.shields.io/badge/CONNECT%20ON%20TELEGRAM-17171A?style=for-the-badge\&logo=telegram\&logoColor=26A5E4)" alt="Telegram">   \</a> \</p>
-
----
-
-\<p align="center">   \<samp>BUILD. BREAK. UNDERSTAND. IMPROVE. REPEAT.\</samp>   \<br>\<br>   \<sub>Alhamdulillah — for the knowledge, the opportunity to learn, and every new beginning.\</sub>   \<br>   \<sub>© Dilshodbek Davronov\</sub> \</p>
+<p align="center">
+  <a href="mailto:shohruhakang89@gmail.com"><img src="footer.svg" alt="Let's build something useful. Open to remote roles and collaborations — shohruhakang89@gmail.com, t.me/DavronovOrg, huggingface.co/shohruhakang89. Alhamdulillah — for the skill, the patience, and the next commit." width="100%"></a>
+</p>
