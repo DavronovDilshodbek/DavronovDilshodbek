@@ -108,6 +108,20 @@ Four projects, each taken from first sketch to something real.
   <img src="divider.svg" alt="" width="100%">
 </p>
 
+## Interface Lab
+
+A collection of premium UI experiments — liquid glass, editorial typography, analytics, commerce and profile cards.
+
+<p align="center">
+  <a href="https://github.com/DavronovDilshodbek/DavronovDilshodbek/tree/main/interface-lab"><img src="https://img.shields.io/badge/Explore-Interface%20Lab-17171A?style=for-the-badge&logo=github&logoColor=FFFFFF" alt="Explore Interface Lab"></a>
+  &nbsp;
+  <a href="https://davronovdilshodbek.github.io/DavronovDilshodbek/interface-lab/"><img src="https://img.shields.io/badge/Live%20Preview-GitHub%20Pages-17171A?style=for-the-badge&logo=githubpages&logoColor=FFFFFF" alt="Live preview"></a>
+</p>
+
+<p align="center">
+  <a href="interface-lab/"><b>Open the interactive showcase ↗</b></a>
+</p>
+
 ## GitHub, by the numbers
 
 <p align="center">
