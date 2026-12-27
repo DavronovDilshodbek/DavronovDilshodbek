@@ -11,7 +11,7 @@
 
 ## About
 
-**Assalomu alaykum!** I'm Dilshodbek — a software engineer building across **backends**, **Linux infrastructure**, and **applied AI**. I like owning a problem from first sketch to a live server: designing the architecture, writing the code, deploying it, and keeping it running.
+**Assalomu Alaykum Va Rahmatullohi Va Barakatuhu!** I'm Dilshodbek — a software engineer building across **backends**, **Linux infrastructure**, and **applied AI**. I like owning a problem from first sketch to a live server: designing the architecture, writing the code, deploying it, and keeping it running.
 
 > **Islam & IT** — honest craft, clean architecture, and never stopping the learning.
 
