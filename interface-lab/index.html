@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#09090d">
+<title>Interface Lab — Dilshodbek Davronov</title>
+<meta name="description" content="A curated collection of experimental interface concepts by Dilshodbek Davronov.">
+<style>
+@import url('https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap');
+:root{color-scheme:dark;--bg:#09090d;--panel:#111116;--line:rgba(255,255,255,.09);--muted:#85838f;--text:#f4f1f8;--violet:#a78bfa;--pink:#f0abfc;--amber:#f5c27a;--mint:#9de3d0;--mono:'DM Mono',monospace;--sans:'DM Sans',sans-serif;--display:'Manrope',sans-serif}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:radial-gradient(ellipse at 75% 0%,rgba(108,74,171,.15),transparent 34%),radial-gradient(ellipse at 0% 38%,rgba(75,105,145,.08),transparent 28%),var(--bg);color:var(--text);font-family:var(--sans);overflow-x:hidden}a{color:inherit;text-decoration:none}button{font:inherit}.noise{position:fixed;inset:0;pointer-events:none;z-index:20;opacity:.035;background-image:url("data:image/svg+xml,%3Csvg viewBox='0 0 180 180' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='.5'/%3E%3C/svg%3E")}.wrap{width:min(1160px,calc(100% - 48px));margin:auto}.topbar{height:76px;display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid var(--line)}.brand{display:flex;gap:12px;align-items:center;font:500 12px var(--mono);letter-spacing:.12em;text-transform:uppercase}.mark{width:28px;height:28px;border:1px solid rgba(255,255,255,.22);border-radius:9px;display:grid;place-items:center;background:linear-gradient(145deg,rgba(167,139,250,.25),rgba(255,255,255,.025));color:#d9caff}.nav{display:flex;gap:26px;color:#aaa7b2;font-size:12px}.nav a:hover{color:white}.availability{display:flex;align-items:center;gap:8px;color:#c6c1ce;font:11px var(--mono)}.pulse{width:6px;height:6px;border-radius:50%;background:var(--mint);box-shadow:0 0 13px var(--mint)}
+.hero{padding:106px 0 82px;position:relative}.eyebrow{font:11px var(--mono);letter-spacing:.18em;color:#aaa2b8;text-transform:uppercase;display:flex;align-items:center;gap:12px}.eyebrow:before{content:"";width:27px;height:1px;background:var(--violet)}h1{font:500 clamp(54px,9vw,108px)/.98 var(--display);letter-spacing:-.075em;margin:26px 0 24px;max-width:920px}.gradient{background:linear-gradient(105deg,#f5f1fa 10%,#c8b6ff 47%,#f0abfc 83%);-webkit-background-clip:text;background-clip:text;color:transparent}.hero-bottom{display:flex;justify-content:space-between;align-items:end;gap:30px}.intro{max-width:490px;color:#a6a2ad;font-size:15px;line-height:1.8}.hero-meta{font:10px/1.9 var(--mono);color:#716d7a;text-align:right;letter-spacing:.08em}.hero-orb{position:absolute;right:8%;top:90px;width:260px;height:260px;border-radius:50%;background:radial-gradient(circle at 35% 28%,rgba(235,219,255,.35),rgba(154,116,232,.12) 25%,rgba(102,67,153,.06) 48%,transparent 70%);filter:blur(5px);pointer-events:none;animation:float 9s ease-in-out infinite}@keyframes float{50%{transform:translate(14px,-17px) scale(1.05)}}
+.section-head{display:flex;justify-content:space-between;align-items:end;margin:0 0 24px}.section-kicker{font:10px var(--mono);letter-spacing:.16em;color:#8c8796;text-transform:uppercase}.section-title{font:600 24px var(--display);letter-spacing:-.04em;margin:7px 0 0}.count{font:10px var(--mono);color:#696573}.showcase{padding:0 0 92px}.grid{display:grid;grid-template-columns:repeat(12,1fr);gap:16px}.tile{position:relative;min-height:280px;border:1px solid var(--line);border-radius:19px;overflow:hidden;background:linear-gradient(145deg,rgba(255,255,255,.055),rgba(255,255,255,.012));transition:transform .45s cubic-bezier(.2,.8,.2,1),border-color .35s,box-shadow .35s;isolation:isolate}.tile:hover{transform:translateY(-5px);border-color:rgba(194,170,255,.35);box-shadow:0 24px 70px rgba(0,0,0,.32)}.tile.wide{grid-column:span 7}.tile.narrow{grid-column:span 5}.tile.third{grid-column:span 4}.tile.half{grid-column:span 6}.tile-label{position:absolute;top:19px;left:21px;z-index:3;font:9px var(--mono);letter-spacing:.14em;color:#8e8998;text-transform:uppercase}.tile-index{position:absolute;top:19px;right:21px;z-index:3;font:9px var(--mono);color:#66616f}.tile-foot{position:absolute;left:21px;right:21px;bottom:18px;display:flex;justify-content:space-between;align-items:center;z-index:3}.tile-name{font:600 13px var(--display);letter-spacing:-.02em}.tile-type{font:9px var(--mono);color:#817c8a}
+.glass-stage{height:100%;min-height:320px;display:grid;place-items:center;padding:55px 22px 54px;background:radial-gradient(ellipse at 50% 45%,rgba(156,126,231,.2),transparent 58%)}.glass-window{width:min(390px,100%);padding:15px;border:1px solid rgba(255,255,255,.2);border-radius:22px;background:linear-gradient(140deg,rgba(255,255,255,.16),rgba(255,255,255,.035));box-shadow:0 20px 60px #0008,inset 0 1px rgba(255,255,255,.2);backdrop-filter:blur(22px);transform:rotate(-3deg)}.glass-top{display:flex;align-items:center;justify-content:space-between;padding:1px 2px 13px;color:#dcd5ed;font-size:10px}.avatar{width:26px;height:26px;border-radius:9px;background:linear-gradient(135deg,#c4b5fd,#f0abfc);display:grid;place-items:center;color:#292033;font-size:10px;font-weight:700}.chat-row{display:flex;gap:9px;align-items:end;margin:8px 0}.bubble{padding:10px 12px;border:1px solid rgba(255,255,255,.12);border-radius:13px 13px 13px 4px;background:rgba(255,255,255,.09);font-size:10px;color:#f1edf8}.chat-row.out{justify-content:end}.chat-row.out .bubble{background:linear-gradient(130deg,rgba(157,128,234,.48),rgba(194,122,204,.28));border-radius:13px 13px 4px 13px}.chat-time{font:8px var(--mono);color:#aaa2b7;margin:0 4px 3px}
+.editorial{height:100%;min-height:320px;padding:62px 28px 54px;background:linear-gradient(140deg,#211a2c,#111018 68%);position:relative;overflow:hidden}.editorial:after{content:"";position:absolute;width:250px;height:250px;border-radius:50%;right:-70px;top:20px;background:radial-gradient(circle,rgba(209,169,255,.25),transparent 68%);filter:blur(5px)}.editorial small{font:9px var(--mono);color:#bca9d7;letter-spacing:.18em}.editorial h3{font:500 clamp(32px,4vw,48px)/1.02 var(--display);letter-spacing:-.07em;max-width:330px;margin:24px 0 16px;position:relative;z-index:1}.editorial p{font-size:11px;line-height:1.7;color:#aaa1b4;max-width:250px}.editorial .line{width:40px;height:1px;background:#c8a8f2;margin-top:22px}
+.dashboard{height:100%;min-height:320px;padding:58px 22px 50px;background:radial-gradient(ellipse at 50% 10%,rgba(89,135,145,.13),transparent 60%)}.dash-card{max-width:360px;margin:auto;border:1px solid rgba(255,255,255,.1);border-radius:15px;background:#11171a;padding:17px;box-shadow:0 18px 50px #0007}.dash-head{display:flex;justify-content:space-between;font:9px var(--mono);color:#a4adb0}.dash-number{font:500 36px var(--display);letter-spacing:-.06em;margin:15px 0 2px}.dash-sub{font:9px var(--mono);color:#9de3d0}.bars{height:75px;display:flex;align-items:end;gap:7px;margin-top:18px}.bars i{flex:1;border-radius:5px 5px 2px 2px;background:linear-gradient(180deg,#a9e6d4,rgba(102,166,151,.2));opacity:.8}.dash-foot{display:flex;justify-content:space-between;border-top:1px solid #ffffff12;padding-top:12px;margin-top:15px;color:#7c8988;font:8px var(--mono)}
+.product{height:100%;min-height:300px;padding:58px 24px 52px;background:radial-gradient(ellipse at 50% 43%,rgba(196,150,102,.16),transparent 60%);display:grid;place-items:center}.product-card{width:220px;padding:13px;border-radius:17px;background:#e8e0d5;color:#201d1a;box-shadow:0 22px 45px #0007;transform:rotate(4deg)}.product-art{height:125px;border-radius:11px;background:linear-gradient(135deg,#d9c6aa,#a88b70);display:grid;place-items:center;overflow:hidden}.bottle{width:44px;height:88px;border-radius:11px 11px 9px 9px;background:linear-gradient(90deg,#6f5946,#c6a27a 45%,#705a45);box-shadow:12px 13px 25px #5e463c66;position:relative}.bottle:before{content:"";position:absolute;width:19px;height:16px;left:12px;top:-13px;border-radius:4px 4px 1px 1px;background:#30271f}.bottle:after{content:"NO. 08";position:absolute;top:40px;left:6px;color:#f1e7d7;font:6px var(--mono);letter-spacing:.08em}.product-info{display:flex;justify-content:space-between;align-items:end;padding:12px 2px 1px}.product-info b{font:700 11px var(--display)}.product-info span{font:9px var(--mono);color:#72665a}
+.profile{height:100%;min-height:300px;padding:58px 24px 52px;background:radial-gradient(ellipse at 80% 0%,rgba(133,111,190,.16),transparent 55%)}.profile-card{max-width:355px;margin:auto;border:1px solid #ffffff16;border-radius:17px;padding:20px;background:linear-gradient(145deg,#1a1821,#101015);box-shadow:0 20px 55px #0006}.profile-top{display:flex;gap:13px;align-items:center}.profile-avatar{width:45px;height:45px;border-radius:15px;background:linear-gradient(145deg,#b8a1f4,#44375f);display:grid;place-items:center;color:#17121f;font:800 17px var(--display)}.profile-top b{font:600 12px var(--display)}.profile-top small{display:block;color:#8b8595;font:9px var(--mono);margin-top:4px}.profile-copy{font-size:10px;line-height:1.7;color:#aaa5b2;margin:17px 0}.tags{display:flex;gap:6px;flex-wrap:wrap}.tags span{font:8px var(--mono);padding:6px 8px;border:1px solid #ffffff16;border-radius:6px;color:#c4b5fd}
+.type-stage{height:100%;min-height:300px;padding:64px 24px 50px;background:linear-gradient(145deg,#1b1920,#111014)}.type-stage .big{font:800 clamp(46px,7vw,76px)/.85 var(--display);letter-spacing:-.095em}.type-stage .big em{font-family:Georgia,serif;font-weight:400;color:#d7b9ff}.type-stage .sub{font:10px var(--mono);letter-spacing:.12em;color:#88818f;margin-top:22px}
+.footer{padding:25px 0 38px;border-top:1px solid var(--line);display:flex;justify-content:space-between;gap:20px;color:#77727f;font:9px var(--mono);letter-spacing:.08em}.footer a{color:#c6b3f7}.reveal{opacity:0;transform:translateY(22px);transition:opacity .8s ease,transform .8s cubic-bezier(.2,.8,.2,1)}.reveal.visible{opacity:1;transform:none}
+@media(max-width:760px){.wrap{width:min(100% - 30px,560px)}.nav{display:none}.hero{padding:78px 0 60px}.hero-orb{right:-80px;top:80px;width:210px;height:210px;opacity:.65}h1{font-size:clamp(53px,14vw,82px)}.hero-bottom{display:block}.hero-meta{text-align:left;margin-top:22px}.tile.wide,.tile.narrow,.tile.third,.tile.half{grid-column:span 12}.tile{min-height:290px}.showcase{padding-bottom:65px}.footer{flex-direction:column}.section-title{font-size:21px}}
+@media(prefers-reduced-motion:reduce){*,*:before,*:after{scroll-behavior:auto!important;animation:none!important;transition:none!important}.reveal{opacity:1;transform:none}}
+</style>
+</head>
+<body>
+<div class="noise"></div>
+<header class="wrap topbar">
+  <a class="brand" href="#"><span class="mark">D.</span><span>Davronov <span style="color:#77717f">/</span> Interface Lab</span></a>
+  <nav class="nav"><a href="#studies">Studies</a><a href="https://github.com/DavronovDilshodbek">GitHub</a><a href="https://t.me/DavronovOrg">Contact</a></nav>
+  <div class="availability"><span class="pulse"></span> INDEPENDENT DESIGN STUDIES</div>
+</header>
+<main>
+<section class="wrap hero">
+  <div class="hero-orb"></div>
+  <div class="eyebrow">Selected interface experiments · 2026</div>
+  <h1>Interfaces with<br><span class="gradient">a point of view.</span></h1>
+  <div class="hero-bottom">
+    <p class="intro">A small collection of visual directions, product surfaces and interaction ideas. Built to explore how thoughtful details can make digital products feel unmistakably alive.</p>
+    <div class="hero-meta">DESIGN × ENGINEERING<br>CRAFTED IN TASHKENT<br>SCROLL TO EXPLORE ↓</div>
+  </div>
+</section>
+<section class="wrap showcase" id="studies">
+  <div class="section-head reveal"><div><div class="section-kicker">01 / The collection</div><h2 class="section-title">A few different worlds.</h2></div><div class="count">06 EXPERIMENTS</div></div>
+  <div class="grid">
+    <article class="tile wide reveal">
+      <span class="tile-label">01 — TRANSLUCENT UI</span><span class="tile-index">GLASS / 01</span>
+      <div class="glass-stage"><div class="glass-window">
+        <div class="glass-top"><span style="display:flex;align-items:center;gap:8px"><span class="avatar">M</span> MIRA <span style="color:#91889f">· ONLINE</span></span><span>•••</span></div>
+        <div class="chat-row"><div class="avatar">M</div><div class="bubble">The details make the interface.</div><span class="chat-time">10:42</span></div>
+        <div class="chat-row out"><span class="chat-time">10:43</span><div class="bubble">And the feeling makes it memorable.</div></div>
+        <div style="margin-top:15px;padding:10px 12px;border:1px solid #ffffff20;border-radius:12px;background:#ffffff0b;color:#aaa1b7;font-size:9px">Message something thoughtful… <span style="float:right;color:#d8c4ff">↗</span></div>
+      </div></div>
+      <div class="tile-foot"><span class="tile-name">Soft signal / Messenger surface</span><span class="tile-type">LIQUID GLASS</span></div>
+    </article>
+    <article class="tile narrow reveal">
+      <span class="tile-label">02 — EDITORIAL</span><span class="tile-index">TYPE / 02</span>
+      <div class="editorial"><small>THE QUIET FORM — VOL. 01</small><h3>Less noise.<br><em style="font-family:Georgia,serif;color:#d7b9ff">More meaning.</em></h3><p>A visual language for brands that prefer substance over spectacle.</p><div class="line"></div></div>
+      <div class="tile-foot"><span class="tile-name">Quiet Form / Editorial</span><span class="tile-type">ART DIRECTION</span></div>
+    </article>
+    <article class="tile narrow reveal">
+      <span class="tile-label">03 — PRODUCT UI</span><span class="tile-index">DATA / 03</span>
+      <div class="dashboard"><div class="dash-card"><div class="dash-head"><span>WEEKLY OVERVIEW</span><span>↗ 12.8%</span></div><div class="dash-number">24,860</div><div class="dash-sub">+ 2,840 this week</div><div class="bars"><i style="height:36%"></i><i style="height:58%"></i><i style="height:43%"></i><i style="height:72%"></i><i style="height:55%"></i><i style="height:88%"></i><i style="height:68%"></i><i style="height:100%"></i><i style="height:79%"></i></div><div class="dash-foot"><span>MON</span><span>WED</span><span>FRI</span><span>SUN</span></div></div></div>
+      <div class="tile-foot"><span class="tile-name">Northstar / Analytics card</span><span class="tile-type">DASHBOARD</span></div>
+    </article>
+    <article class="tile third reveal">
+      <span class="tile-label">04 — COMMERCE</span><span class="tile-index">OBJECT / 04</span>
+      <div class="product"><div class="product-card"><div class="product-art"><div class="bottle"></div></div><div class="product-info"><div><b>FORM / OBJECT 08</b><div style="font-size:8px;color:#85786b;margin-top:4px">A study in restraint</div></div><span>$48</span></div></div></div>
+      <div class="tile-foot"><span class="tile-name">Object Eight / Product</span><span class="tile-type">COMMERCE</span></div>
+    </article>
+    <article class="tile third reveal">
+      <span class="tile-label">05 — IDENTITY</span><span class="tile-index">PROFILE / 05</span>
+      <div class="profile"><div class="profile-card"><div class="profile-top"><div class="profile-avatar">A.</div><div><b>Alex Morgan</b><small>PRODUCT DESIGNER · BERLIN</small></div></div><p class="profile-copy">Designing digital spaces where clarity, character and craft meet.</p><div class="tags"><span>PRODUCT</span><span>INTERACTION</span><span>STRATEGY</span></div></div></div>
+      <div class="tile-foot"><span class="tile-name">Personal / Profile card</span><span class="tile-type">IDENTITY</span></div>
+    </article>
+    <article class="tile third reveal">
+      <span class="tile-label">06 — TYPOGRAPHY</span><span class="tile-index">FORM / 06</span>
+      <div class="type-stage"><div class="big">Make it<br><em>matter.</em></div><div class="sub">A STUDY IN SCALE & CONTRAST</div></div>
+      <div class="tile-foot"><span class="tile-name">Statement / Type study</span><span class="tile-type">TYPOGRAPHY</span></div>
+    </article>
+  </div>
+</section>
+</main>
+<footer class="wrap footer"><span>© 2026 DILSHODBEK DAVRONOV — INTERFACE LAB</span><span>BUILT WITH INTENTION · <a href="https://github.com/DavronovDilshodbek">GITHUB ↗</a></span></footer>
+<script>
+const items=document.querySelectorAll('.reveal');
+if('IntersectionObserver'in window){const io=new IntersectionObserver(entries=>entries.forEach(e=>{if(e.isIntersecting){e.target.classList.add('visible');io.unobserve(e.target)}}),{threshold:.12});items.forEach(el=>io.observe(el))}else{items.forEach(el=>el.classList.add('visible'))}
+</script>
+</body>
+</html>
