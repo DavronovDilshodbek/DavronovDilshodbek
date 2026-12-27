@@ -114,8 +114,6 @@ A collection of premium UI experiments — liquid glass, editorial typography, a
 
 <p align="center">
   <a href="https://github.com/DavronovDilshodbek/DavronovDilshodbek/tree/main/interface-lab"><img src="https://img.shields.io/badge/Explore-Interface%20Lab-17171A?style=for-the-badge&logo=github&logoColor=FFFFFF" alt="Explore Interface Lab"></a>
-  &nbsp;
-  <a href="https://davronovdilshodbek.github.io/DavronovDilshodbek/interface-lab/"><img src="https://img.shields.io/badge/Live%20Preview-GitHub%20Pages-17171A?style=for-the-badge&logo=githubpages&logoColor=FFFFFF" alt="Live preview"></a>
 </p>
 
 <p align="center">
