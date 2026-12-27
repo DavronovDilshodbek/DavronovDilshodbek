@@ -15,7 +15,7 @@
 
 > **Islam & IT** — honest craft, clean architecture, and never stopping the learning.
 
-- **Currently** — building **Uzbek speech AI**: STT & TTS pipelines, models and datasets.
+- **Currently** — building **All Language speech AI**: STT & TTS pipelines, models and datasets.
 - **Exploring** — Rust, systems design and training my own models.
 - **Open to** — remote roles and collaborations in Backend · DevOps · AI.
 
